@@ -1,0 +1,1 @@
+Full-stack developer building secure SaaS products and automation systems with Laravel, React/TypeScript, and Python.

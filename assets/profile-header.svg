@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Moein Mehraban — Build systems, not just screens</title>
+  <desc id="desc">A dark terminal-inspired banner with a glowing amber and teal grid, developer identity, and a compact code console.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="0.58" stop-color="#111c31"/>
+      <stop offset="1" stop-color="#101528"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5a94b"/>
+      <stop offset="0.52" stop-color="#f4d18c"/>
+      <stop offset="1" stop-color="#69d6c3"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(930 90) rotate(90) scale(250 380)">
+      <stop offset="0" stop-color="#2ecab5" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#2ecab5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(150 360) rotate(-35) scale(330 250)">
+      <stop offset="0" stop-color="#f5a94b" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#f5a94b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9ab1d1" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="390" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="26" fill="url(#grid)"/>
+  <rect width="1200" height="390" rx="26" fill="url(#glowA)"/>
+  <rect width="1200" height="390" rx="26" fill="url(#glowB)"/>
+  <path d="M0 316C210 270 320 380 520 340S860 250 1200 300" fill="none" stroke="#f5a94b" stroke-opacity=".11" stroke-width="1.5"/>
+  <path d="M0 336C210 290 320 400 520 360S860 270 1200 320" fill="none" stroke="#69d6c3" stroke-opacity=".10" stroke-width="1.5"/>
+
+  <g transform="translate(62 48)">
+    <rect x="0" y="0" width="42" height="42" rx="12" fill="#18263a" stroke="#476078"/>
+    <path d="M12 14L21 8L30 14V27L21 33L12 27Z" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M17 18L21 15L25 18V24L21 27L17 24Z" fill="#69d6c3" fill-opacity=".2" stroke="#69d6c3" stroke-width="1.2"/>
+    <text x="56" y="17" fill="#91a5bd" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">BUILD LOG / 001</text>
+    <text x="56" y="35" fill="#e6edf7" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">MOEIN MEHRABAN</text>
+  </g>
+
+  <g transform="translate(64 145)">
+    <text x="0" y="0" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" letter-spacing="-1.6">BUILD SYSTEMS,</text>
+    <text x="0" y="59" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" letter-spacing="-1.6">NOT JUST SCREENS.</text>
+    <text x="2" y="102" fill="#a8b7cb" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing=".25">Full-stack development · SaaS architecture · Automation</text>
+    <g transform="translate(0 137)">
+      <rect x="0" y="0" width="105" height="29" rx="14.5" fill="#1c2a3c" stroke="#40556d"/>
+      <text x="52.5" y="19" text-anchor="middle" fill="#f6c278" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">LARAVEL</text>
+      <rect x="115" y="0" width="105" height="29" rx="14.5" fill="#1c2a3c" stroke="#40556d"/>
+      <text x="167.5" y="19" text-anchor="middle" fill="#82d8cf" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">REACT</text>
+      <rect x="230" y="0" width="124" height="29" rx="14.5" fill="#1c2a3c" stroke="#40556d"/>
+      <text x="292" y="19" text-anchor="middle" fill="#a9bdfa" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">TYPESCRIPT</text>
+      <rect x="364" y="0" width="100" height="29" rx="14.5" fill="#1c2a3c" stroke="#40556d"/>
+      <text x="414" y="19" text-anchor="middle" fill="#f2d18a" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1">PYTHON</text>
+    </g>
+  </g>
+
+  <g transform="translate(725 90)">
+    <rect x="0" y="0" width="410" height="226" rx="17" fill="#0a1220" fill-opacity=".91" stroke="#536980" stroke-opacity=".65"/>
+    <path d="M0 46H410" stroke="#34475d" stroke-opacity=".8"/>
+    <circle cx="23" cy="23" r="5" fill="#f07870"/>
+    <circle cx="42" cy="23" r="5" fill="#e8b65f"/>
+    <circle cx="61" cy="23" r="5" fill="#65c7a6"/>
+    <text x="205" y="27" text-anchor="middle" fill="#8094ac" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.6">MOEIN@WORKSPACE ~</text>
+
+    <g font-family="Consolas, Menlo, monospace" font-size="13">
+      <text x="27" y="82" fill="#69d6c3">$ whoami</text>
+      <text x="121" y="82" fill="#e7edf5">product-minded developer</text>
+      <text x="27" y="119" fill="#69d6c3">$ focus</text>
+      <text x="95" y="119" fill="#f1c27b">secure SaaS / useful automation</text>
+      <text x="27" y="156" fill="#69d6c3">$ principle</text>
+      <text x="121" y="156" fill="#e7edf5">clarity over cleverness</text>
+      <text x="27" y="193" fill="#69d6c3">$ status</text>
+      <text x="95" y="193" fill="#9cdbc7">building<span fill="#69d6c3">_</span></text>
+    </g>
+    <rect x="346" y="179" width="26" height="3" rx="1.5" fill="#69d6c3" opacity=".8"/>
+    <circle cx="382" cy="180.5" r="2.5" fill="#f5a94b"/>
+  </g>
+
+  <path d="M62 356H1138" stroke="#6b809a" stroke-opacity=".38"/>
+  <text x="64" y="376" fill="#7589a2" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.8">DESIGNED TO SCALE · BUILT TO BE USEFUL</text>
+  <text x="1136" y="376" text-anchor="end" fill="#7589a2" font-family="Consolas, Menlo, monospace" font-size="10">v1.0 / IN PROGRESS</text>
+</svg>
